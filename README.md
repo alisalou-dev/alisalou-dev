@@ -32,3 +32,4 @@ These are tools used in my projects; I'm continuing to develop my skills.
 
 - [GitHub](https://github.com/alisalou-dev)
 - [LinkedIn](https://www.linkedin.com/in/ali-salou-928809452/)
+- [whatsapp](https://wa.me/96181877323)
